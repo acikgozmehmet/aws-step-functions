@@ -14,6 +14,7 @@ A standalone collection of EventBridge-focused study notes, separate from the nu
 | [08](08_EventBridge_vs_StepFunctions_vs_SQS_Study_Notes.md) | Decision table: orchestration vs. event routing vs. buffering, with corrected pricing/throughput claims | Design Decode Camp | Standard |
 | [09](09_EventBridge_Scheduler_vs_StepFunctions_Study_Notes.md) | EventBridge Scheduler vs. a Step Functions Wait state, for timers | Be A Better Dev | Standard |
 | [10](10_EventBridge_GuardDuty_Automated_Remediation_Study_Notes.md) | **GuardDuty/Security Hub → EventBridge → Lambda/Step Functions remediation — the sequel to tutorial/20** | Cybr | **Full — pick** |
+| [11](11_EventBridge_Custom_Bus_Archive_Metrics_Study_Notes.md) | Custom event bus creation (KMS, resource policy, archive), built-in CloudWatch metrics, and one rule fanning out to SQS + Step Functions at once | StratusGrid | Full |
 
 ## The four picks
 
